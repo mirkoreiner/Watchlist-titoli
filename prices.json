@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-03T20:57:42+00:00",
+  "generatedAt": "2026-12-04T10:36:38+00:00",
   "quotes": {
     "AWK": {
-      "close": 155.245,
+      "close": 155.28,
       "previousClose": 153.38,
       "asOfDate": "2026-12-03",
       "currency": "USD",
-      "peRatio": 26.86,
+      "peRatio": 26.54,
       "alertStatus": "upper"
     },
     "CLH": {
-      "close": 293.54,
+      "close": 293.78,
       "previousClose": 295.61,
       "asOfDate": "2026-12-03",
       "currency": "USD",
-      "peRatio": 29.32,
+      "peRatio": 29.35,
       "alertStatus": "none"
     },
     "IFX.DE": {
-      "close": 47.86,
-      "previousClose": 45.73,
-      "asOfDate": "2026-12-03",
+      "close": 46.475,
+      "previousClose": 47.86,
+      "asOfDate": "2026-12-04",
       "currency": "EUR",
-      "peRatio": 40.91,
+      "peRatio": 39.05,
       "alertStatus": "lower"
     },
     "LR.PA": {
-      "close": 135.05,
-      "previousClose": 130.45,
-      "asOfDate": "2026-12-03",
+      "close": 132.3,
+      "previousClose": 135.05,
+      "asOfDate": "2026-12-04",
       "currency": "EUR",
-      "peRatio": 25.24,
+      "peRatio": 24.73,
       "alertStatus": "none"
     },
     "SY1.DE": {
-      "close": 98.42,
-      "previousClose": 98.04,
-      "asOfDate": "2026-12-03",
+      "close": 98.96,
+      "previousClose": 98.42,
+      "asOfDate": "2026-12-04",
       "currency": "EUR",
-      "peRatio": 55.29,
+      "peRatio": 55.6,
       "alertStatus": "none"
     },
     "WM": {
-      "close": 241.87,
+      "close": 242.12,
       "previousClose": 244.45,
       "asOfDate": "2026-12-03",
       "currency": "USD",
-      "peRatio": 31.74,
+      "peRatio": 32.07,
       "alertStatus": "upper"
     },
     "WMS": {
-      "close": 120.75,
+      "close": 120.8,
       "previousClose": 119.04,
       "asOfDate": "2026-12-03",
       "currency": "USD",
-      "peRatio": 21.42,
+      "peRatio": 21.12,
       "alertStatus": "none"
     }
   }
