@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2026-12-10T09:24:05+00:00",
+  "generatedAt": "2026-12-11T10:51:30+00:00",
   "quotes": {
     "AWK": {
-      "close": 157.17,
-      "previousClose": 157.53,
-      "asOfDate": "2026-12-09",
+      "close": 158.11,
+      "previousClose": 157.17,
+      "asOfDate": "2026-12-10",
       "currency": "USD",
-      "peRatio": 27.53,
+      "peRatio": 27.35,
       "alertStatus": "upper"
     },
     "CLH": {
-      "close": 288.58,
-      "previousClose": 287.05,
-      "asOfDate": "2026-12-09",
+      "close": 280.59,
+      "previousClose": 288.58,
+      "asOfDate": "2026-12-10",
       "currency": "USD",
-      "peRatio": 29.21,
+      "peRatio": 28.4,
       "alertStatus": "lower"
     },
     "IFX.DE": {
-      "close": 45.96,
-      "previousClose": 46.225,
-      "asOfDate": "2026-12-10",
+      "close": 44.535,
+      "previousClose": 45.595,
+      "asOfDate": "2026-12-11",
       "currency": "EUR",
-      "peRatio": 39.62,
+      "peRatio": 39.07,
       "alertStatus": "lower"
     },
     "LR.PA": {
-      "close": 133.6,
-      "previousClose": 133.1,
-      "asOfDate": "2026-12-10",
+      "close": 130.25,
+      "previousClose": 132.0,
+      "asOfDate": "2026-12-11",
       "currency": "EUR",
-      "peRatio": 24.97,
+      "peRatio": 25.54,
       "alertStatus": "none"
     },
     "SY1.DE": {
-      "close": 97.38,
-      "previousClose": 97.38,
-      "asOfDate": "2026-12-10",
+      "close": 97.04,
+      "previousClose": 96.5,
+      "asOfDate": "2026-12-11",
       "currency": "EUR",
-      "peRatio": 54.71,
+      "peRatio": 54.82,
       "alertStatus": "none"
     },
     "WM": {
-      "close": 244.16,
-      "previousClose": 243.54,
-      "asOfDate": "2026-12-09",
+      "close": 242.45,
+      "previousClose": 244.16,
+      "asOfDate": "2026-12-10",
       "currency": "USD",
-      "peRatio": 32.08,
+      "peRatio": 31.82,
       "alertStatus": "upper"
     },
     "WMS": {
-      "close": 121.43,
-      "previousClose": 119.51,
-      "asOfDate": "2026-12-09",
+      "close": 115.27,
+      "previousClose": 121.43,
+      "asOfDate": "2026-12-10",
       "currency": "USD",
-      "peRatio": 20.9,
-      "alertStatus": "none"
+      "peRatio": 20.44,
+      "alertStatus": "lower"
     }
   }
 }
