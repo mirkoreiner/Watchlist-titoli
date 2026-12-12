@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-11T10:51:30+00:00",
+  "generatedAt": "2026-12-12T10:57:58+00:00",
   "quotes": {
     "AWK": {
-      "close": 158.11,
-      "previousClose": 157.17,
-      "asOfDate": "2026-12-10",
+      "close": 157.89,
+      "previousClose": 158.11,
+      "asOfDate": "2026-12-11",
       "currency": "USD",
-      "peRatio": 27.35,
+      "peRatio": 27.32,
       "alertStatus": "upper"
     },
     "CLH": {
-      "close": 280.59,
-      "previousClose": 288.58,
-      "asOfDate": "2026-12-10",
+      "close": 282.44,
+      "previousClose": 280.59,
+      "asOfDate": "2026-12-11",
       "currency": "USD",
-      "peRatio": 28.4,
+      "peRatio": 28.59,
       "alertStatus": "lower"
     },
     "IFX.DE": {
-      "close": 44.535,
+      "close": 45.415,
       "previousClose": 45.595,
       "asOfDate": "2026-12-11",
       "currency": "EUR",
-      "peRatio": 39.07,
+      "peRatio": 39.84,
       "alertStatus": "lower"
     },
     "LR.PA": {
-      "close": 130.25,
+      "close": 131.25,
       "previousClose": 132.0,
       "asOfDate": "2026-12-11",
       "currency": "EUR",
-      "peRatio": 25.54,
+      "peRatio": 24.53,
       "alertStatus": "none"
     },
     "SY1.DE": {
-      "close": 97.04,
+      "close": 98.84,
       "previousClose": 96.5,
       "asOfDate": "2026-12-11",
       "currency": "EUR",
-      "peRatio": 54.82,
+      "peRatio": 55.53,
       "alertStatus": "none"
     },
     "WM": {
-      "close": 242.45,
-      "previousClose": 244.16,
-      "asOfDate": "2026-12-10",
+      "close": 240.53,
+      "previousClose": 242.45,
+      "asOfDate": "2026-12-11",
       "currency": "USD",
-      "peRatio": 31.82,
+      "peRatio": 31.57,
       "alertStatus": "upper"
     },
     "WMS": {
-      "close": 115.27,
-      "previousClose": 121.43,
-      "asOfDate": "2026-12-10",
+      "close": 118.9,
+      "previousClose": 115.27,
+      "asOfDate": "2026-12-11",
       "currency": "USD",
-      "peRatio": 20.44,
+      "peRatio": 21.08,
       "alertStatus": "lower"
     }
   }
