@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:22:35+00:00",
+  "generatedAt": "2026-12-25T01:14:47+00:00",
   "quotes": {
     "AWK": {
       "close": null,
@@ -18,12 +18,12 @@
       "alertStatus": "none"
     },
     "IFX.DE": {
-      "close": null,
-      "previousClose": null,
-      "asOfDate": null,
+      "close": 49.22,
+      "previousClose": 48.675,
+      "asOfDate": "2026-12-23",
       "currency": "EUR",
-      "peRatio": 39.83,
-      "alertStatus": "none"
+      "peRatio": 43.18,
+      "alertStatus": "lower"
     },
     "LR.PA": {
       "close": null,
@@ -34,11 +34,11 @@
       "alertStatus": "none"
     },
     "SY1.DE": {
-      "close": null,
-      "previousClose": null,
-      "asOfDate": null,
+      "close": 99.1,
+      "previousClose": 98.8,
+      "asOfDate": "2026-12-23",
       "currency": "EUR",
-      "peRatio": 55.16,
+      "peRatio": 55.99,
       "alertStatus": "none"
     },
     "WM": {
